@@ -16,7 +16,7 @@ public class ExampleModClient implements ClientModInitializer {
 			KeyMapping.Category.register(Identifier.fromNamespaceAndPath("fly-mod", "keys"));
 
 	private static final KeyMapping TOGGLE_FLY = KeyMappingHelper.registerKeyMapping(
-			new KeyMapping("key.fly-mod.toggle_fly", InputConstants.Type.KEYSYM, InputConstants.KEY_F, CATEGORY)
+			new KeyMapping("key.fly-mod.toggle_fly", InputConstants.Type.KEYBOARD, InputConstants.KEY_F, CATEGORY)
 	);
 
 	@Override
